@@ -1,14 +1,10 @@
 Welcome to the Demo01_vanha wiki!
 
 
-* [Tästä tokasivulle](tokasivu)
-* [Tästä kolmannellesivulle](kolmassivu)
-
-
 | eka | toka | kolmas |
 |:--:|:--:|:--:|
-| | | |
-| | | |
+|[Tästä tokasivulle](tokasivu)| | |
+|[Tästä kolmannellesivulle](kolmassivu)| | |
 | | | |
 | | | |
 | | | |
